@@ -28,9 +28,19 @@
 
 ## Highlights
 
+> [!TIP]
+> 🎁 **Christmas Special! I'm hosting a free API!**
+>
+> I'm running a public load test for a bit. Feel free to try it out on your own sites!
+>
+> `ck_qk1KkJRInThwwRFPh_ikd3Sn1vKjWXvLagaFvec5MLUHeV1l`
+>
+> [Documentation](https://proofofbot.de/) · [Live Stats](https://stats.proofofbot.de/) · [Discord](https://discord.gg/PQQUNm7CJa)
+
 - Use `cf-solve` on the command line or `research_cf` in Rust.
 - Each concurrent solve has its own V8 isolate, cookie jar and browser fingerprint.
 - On an Apple M3, [median solve time](#benchmarks) was **1.7 s** without proof of work and **2.6 s** with a checkbox.
+
 
 ## Install
 
